@@ -1,1 +1,6 @@
+__pycache__/
+*.pyc
 .env
+logs/
+.faiss/
+.pytest_cache/
